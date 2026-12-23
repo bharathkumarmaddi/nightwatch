@@ -1,0 +1,7 @@
+flask==0.12.2
+jinja2==2.10
+requests==2.19.1
+urllib3==1.24.1
+pyyaml==5.3
+django==5.2.19
+pillow==8.0.0

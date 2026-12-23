@@ -1,0 +1,4 @@
+.nightwatch/
+__pycache__/
+*.pyc
+.venv/
